@@ -1,0 +1,19 @@
+# build output
+*.o
+*.exe
+*.zip
+installer/README-built.txt
+dist/
+release/
+
+# editors / OS
+.vscode/
+.idea/
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# local logs
+*.log

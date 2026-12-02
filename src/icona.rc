@@ -1,0 +1,59 @@
+1 ICON "icona.ico"
+300 RCDATA "logo64.png"   // MachoLike: il logo nella barra dei menu
+
+// sfondi di FluidWin (sfondi.h): JPG 3840x2160 dentro l'exe, estratti quando si sceglie uno nelle impostazioni
+201 RCDATA "sfondi/colline.jpg"
+202 RCDATA "sfondi/seta.jpg"
+203 RCDATA "sfondi/pastello.jpg"
+// MachoLike: gli sfondi lucidi (Dark e Bright), fatti per MachoLike
+210 RCDATA "sfondi/ml_dark_CrimsonLiquidGlassWaves.jpg"
+211 RCDATA "sfondi/ml_dark_EmeraldGlassWaveRibbons.jpg"
+212 RCDATA "sfondi/ml_dark_GlossyBlueGlassWaves.jpg"
+213 RCDATA "sfondi/ml_dark_GlossyBurgundyGlassWaves.jpg"
+214 RCDATA "sfondi/ml_dark_GlossyEmeraldGlassWaves.jpg"
+215 RCDATA "sfondi/ml_dark_GlossyGoldenGlassWaves.jpg"
+216 RCDATA "sfondi/ml_dark_LiquidGlassMagentaWaves.jpg"
+217 RCDATA "sfondi/ml_dark_LuminousVioletGlassWaves.jpg"
+218 RCDATA "sfondi/ml_dark_MidnightGlasswaveRibbons.jpg"
+219 RCDATA "sfondi/ml_dark_MoltenCopperGlassWaves.jpg"
+220 RCDATA "sfondi/ml_dark_SapphireGlassWavescape.jpg"
+221 RCDATA "sfondi/ml_bright_EmeraldLiquidGlassBubblesAndRibbons.jpg"
+222 RCDATA "sfondi/ml_bright_EmeraldLiquidGlassWaves.jpg"
+223 RCDATA "sfondi/ml_bright_FuturisticMagentaGlassBlossom.jpg"
+224 RCDATA "sfondi/ml_bright_GlassyCoralWavesInPlumLight.jpg"
+225 RCDATA "sfondi/ml_bright_GlassyMagentaBloomOnPlum.jpg"
+226 RCDATA "sfondi/ml_bright_GlossyAmberGlassRibbonsInIndigo.jpg"
+227 RCDATA "sfondi/ml_bright_GlossyAmberGlassWavescape.jpg"
+228 RCDATA "sfondi/ml_bright_GlossyIndigoLiquidRibbons.jpg"
+229 RCDATA "sfondi/ml_bright_LiquidGlassBlueWavescape.jpg"
+230 RCDATA "sfondi/ml_bright_LuminousLiquidGlassRibbons.jpg"
+231 RCDATA "sfondi/ml_bright_RubyGlassVortex.jpg"
+232 RCDATA "sfondi/ml_bright_SapphireGlassflowAbstractWallpaper.jpg"
+233 RCDATA "sfondi/ml_bright_LiquidGlass.jpg"
+204 RCDATA "sfondi/golden.jpg"   // MachoLike: Golden Hour (originale, generato)
+
+1 VERSIONINFO
+FILEVERSION     1,0,1,0
+PRODUCTVERSION  1,0,1,0
+FILEOS          0x40004
+FILETYPE        0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041004B0"
+        BEGIN
+            VALUE "CompanyName",      "Arizon Software"
+            VALUE "FileDescription",  "MachoLike"
+            VALUE "FileVersion",      "v1.0.1"
+            VALUE "InternalName",     "MachoLike"
+            VALUE "LegalCopyright",   "Copyright (c) 2026 Arizon Software. Based on FluidWin (c) Clooudy - MIT license"
+            VALUE "OriginalFilename", "MachoLike.exe"
+            VALUE "ProductName",      "MachoLike"
+            VALUE "ProductVersion",   "v1.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0410, 1200
+    END
+END
